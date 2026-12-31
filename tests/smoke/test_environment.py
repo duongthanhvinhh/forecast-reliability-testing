@@ -22,7 +22,8 @@ CORE_PACKAGES = [
     ("langgraph", "langgraph"),
     ("litellm", "litellm"),
     ("pytest", "pytest"),
-    ("hypothesis", "hypothesis")
+    ("hypothesis", "hypothesis"),
+    ("yfinance", "yfinance")
 ]
 
 def test_python_version_is_pinned():
